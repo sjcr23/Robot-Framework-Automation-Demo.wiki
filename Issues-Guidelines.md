@@ -1,6 +1,6 @@
 ## Reporte de errores
 
-A continuación se detalla una guía para el reporte errores. Se recomienda leer primero la especificación de [Etiquetas](https://github.com/sjcr23/ic-6831-proyectoII-demo/labels) del repositorio. Revisar también el Apéndice de Definiciones al final de este página.
+A continuación se detalla una guía para el reporte errores. Se recomienda leer primero la especificación de [Etiquetas](https://github.com/sjcr23/ic-6831-proyectoII-demo/labels) del repositorio. Revisar también el [Diccionario de Definiciones.](https://github.com/sjcr23/ic-6831-proyectoII-demo/wiki/Diccionario-de-Definiciones)
 
 ### Especificación
 
