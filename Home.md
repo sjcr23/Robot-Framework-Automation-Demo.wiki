@@ -1,1 +1,1 @@
-Welcome to the ic-6831-proyectoII-demo wiki!
+Wiki del repo ic-6831-proyectoII-demo!
